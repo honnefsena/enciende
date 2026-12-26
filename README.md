@@ -5,7 +5,6 @@ Página estática em HTML, CSS e JS puros, sem build. A Netlify publica a pasta 
 ## Antes de publicar
 
 - `prueba/index.html`: trocar `FORM_ID` pelo número do formulário do Kit.
-- `prueba/privacidad.html`: trocar `CORREO_CONTACTO` pelo e-mail de contato.
 
 No Kit, o endereço de agradecimento é `/gracias.html`.
 
